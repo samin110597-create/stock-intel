@@ -4,17 +4,17 @@
    "status": "NOT QUALIFIED",
    "horizon_days": 5,
    "reasons": [
-    "Brier skill -0.0500 < 0.005 (no better than predicting the base rate)",
+    "Brier skill -0.0496 < 0.005 (no better than predicting the base rate)",
     "skill positive in only 2/6 folds (unstable across time, likely one lucky regime)",
-    "permutation p=0.771 > 0.05 (skill indistinguishable from noise)"
+    "permutation p=0.781 > 0.05 (skill indistinguishable from noise)"
    ],
    "scorecard": {
-    "Out-of-sample rows": 476,
-    "Base rate": 0.6008,
-    "Brier score": 0.25783,
-    "Brier skill": -0.05,
-    "Log loss": 0.71025,
-    "Permutation p-value": 0.7706,
+    "Out-of-sample rows": 477,
+    "Base rate": 0.6017,
+    "Brier score": 0.25767,
+    "Brier skill": -0.04962,
+    "Log loss": 0.70994,
+    "Permutation p-value": 0.7806,
     "Folds with positive skill": "2 of 6"
    },
    "fold_skill": [
@@ -23,7 +23,7 @@
     -0.1724,
     0.0054,
     -0.0678,
-    -0.0007
+    -0.0008
    ],
    "reliability": [
     {
@@ -56,10 +56,10 @@
     },
     {
      "bin": "0.5-0.6",
-     "n": 268,
-     "predicted": 0.5525,
-     "observed": 0.6157,
-     "gap": -0.0631
+     "n": 269,
+     "predicted": 0.5526,
+     "observed": 0.6171,
+     "gap": -0.0645
     },
     {
      "bin": "0.6-0.7",
@@ -109,9 +109,9 @@
     },
     {
      "decile": 5,
-     "n": 91,
+     "n": 92,
      "pred": 0.5716,
-     "observed": 0.4505
+     "observed": 0.4565
     },
     {
      "decile": 6,
@@ -134,15 +134,15 @@
    "reasons": [
     "Brier skill -0.0434 < 0.005 (no better than predicting the base rate)",
     "skill positive in only 1/6 folds (unstable across time, likely one lucky regime)",
-    "permutation p=0.941 > 0.05 (skill indistinguishable from noise)"
+    "permutation p=0.946 > 0.05 (skill indistinguishable from noise)"
    ],
    "scorecard": {
-    "Out-of-sample rows": 476,
-    "Base rate": 0.5315,
-    "Brier score": 0.26354,
-    "Brier skill": -0.04343,
-    "Log loss": 0.7226,
-    "Permutation p-value": 0.9405,
+    "Out-of-sample rows": 477,
+    "Base rate": 0.5304,
+    "Brier score": 0.26373,
+    "Brier skill": -0.04336,
+    "Log loss": 0.72298,
+    "Permutation p-value": 0.946,
     "Folds with positive skill": "1 of 6"
    },
    "fold_skill": [
@@ -151,7 +151,7 @@
     0.0007,
     -0.0014,
     -0.137,
-    -0.0158
+    -0.0167
    ],
    "reliability": [
     {
@@ -163,10 +163,10 @@
     },
     {
      "bin": "0.5-0.6",
-     "n": 261,
-     "predicted": 0.5813,
-     "observed": 0.567,
-     "gap": 0.0143
+     "n": 262,
+     "predicted": 0.5814,
+     "observed": 0.5649,
+     "gap": 0.0165
     },
     {
      "bin": "0.6-0.7",
@@ -211,9 +211,9 @@
     },
     {
      "decile": 3,
-     "n": 41,
+     "n": 42,
      "pred": 0.5932,
-     "observed": 0.3659
+     "observed": 0.3571
     },
     {
      "decile": 4,
@@ -223,15 +223,15 @@
     },
     {
      "decile": 5,
-     "n": 2,
-     "pred": 0.6034,
+     "n": 1,
+     "pred": 0.6025,
      "observed": 1.0
     },
     {
      "decile": 6,
-     "n": 73,
+     "n": 74,
      "pred": 0.609,
-     "observed": 0.4795
+     "observed": 0.4865
     },
     {
      "decile": 7,
