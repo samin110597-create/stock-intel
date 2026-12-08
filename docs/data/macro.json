@@ -9,10 +9,10 @@
   "credit_stress": 1
  },
  "detail": {
-  "real_yield_chg_60d_bp": 47.0,
-  "breakeven_chg_60d_bp": -25.0,
+  "real_yield_chg_60d_bp": 43.0,
+  "breakeven_chg_60d_bp": -27.0,
   "dxy_chg_60d_pct": 5.66,
-  "hy_oas_chg_60d_bp": 90.0
+  "hy_oas_chg_60d_bp": 92.0
  },
  "missing": [],
  "freshness": [
@@ -20,8 +20,8 @@
    "series": "breakeven_10y",
    "fred_id": "T10YIE",
    "freq": "D",
-   "last_obs": "2026-12-07T00:00:00.000",
-   "age_days": 1,
+   "last_obs": "2026-12-08T00:00:00.000",
+   "age_days": 0,
    "tolerance_days": 6,
    "status": "ok"
   },
@@ -47,8 +47,8 @@
    "series": "fed_funds",
    "fred_id": "DFF",
    "freq": "D",
-   "last_obs": "2026-12-04T00:00:00.000",
-   "age_days": 4,
+   "last_obs": "2026-12-07T00:00:00.000",
+   "age_days": 1,
    "tolerance_days": 6,
    "status": "ok"
   },
@@ -56,8 +56,8 @@
    "series": "hy_spread",
    "fred_id": "BAMLH0A0HYM2",
    "freq": "D",
-   "last_obs": "2026-12-04T00:00:00.000",
-   "age_days": 4,
+   "last_obs": "2026-12-07T00:00:00.000",
+   "age_days": 1,
    "tolerance_days": 8,
    "status": "ok"
   },
@@ -65,8 +65,8 @@
    "series": "nominal_10y",
    "fred_id": "DGS10",
    "freq": "D",
-   "last_obs": "2026-12-04T00:00:00.000",
-   "age_days": 4,
+   "last_obs": "2026-12-07T00:00:00.000",
+   "age_days": 1,
    "tolerance_days": 6,
    "status": "ok"
   },
@@ -74,8 +74,8 @@
    "series": "real_yield_10y",
    "fred_id": "DFII10",
    "freq": "D",
-   "last_obs": "2026-12-04T00:00:00.000",
-   "age_days": 4,
+   "last_obs": "2026-12-07T00:00:00.000",
+   "age_days": 1,
    "tolerance_days": 6,
    "status": "ok"
   },
@@ -83,8 +83,8 @@
    "series": "real_yield_5y",
    "fred_id": "DFII5",
    "freq": "D",
-   "last_obs": "2026-12-04T00:00:00.000",
-   "age_days": 4,
+   "last_obs": "2026-12-07T00:00:00.000",
+   "age_days": 1,
    "tolerance_days": 6,
    "status": "ok"
   },
@@ -98,11 +98,20 @@
    "status": "ok"
   },
   {
+   "series": "usdcad",
+   "fred_id": "DEXCAUS",
+   "freq": "D",
+   "last_obs": "2026-12-04T00:00:00.000",
+   "age_days": 4,
+   "tolerance_days": 12,
+   "status": "ok"
+  },
+  {
    "series": "yield_curve",
    "fred_id": "T10Y2Y",
    "freq": "D",
-   "last_obs": "2026-12-07T00:00:00.000",
-   "age_days": 1,
+   "last_obs": "2026-12-08T00:00:00.000",
+   "age_days": 0,
    "tolerance_days": 6,
    "status": "ok"
   },
@@ -141,23 +150,10 @@
    "age_days": 68,
    "tolerance_days": 55,
    "status": "STALE"
-  },
-  {
-   "series": "usdcad",
-   "fred_id": "DEXCAUS",
-   "freq": "D",
-   "last_obs": "2026-11-23T00:00:00.000",
-   "age_days": 15,
-   "tolerance_days": 12,
-   "status": "STALE"
   }
  ],
  "series": {
   "real_yield_10y": [
-   [
-    "2025-12-05",
-    1.88
-   ],
    [
     "2025-12-08",
     1.91
@@ -1153,6 +1149,10 @@
    [
     "2026-12-04",
     2.9
+   ],
+   [
+    "2026-12-07",
+    2.89
    ]
   ],
   "dxy_broad": [
@@ -2159,10 +2159,6 @@
   ],
   "breakeven_10y": [
    [
-    "2025-12-08",
-    2.26
-   ],
-   [
     "2025-12-09",
     2.26
    ],
@@ -3157,13 +3153,13 @@
    [
     "2026-12-07",
     2.12
+   ],
+   [
+    "2026-12-08",
+    2.13
    ]
   ],
   "hy_spread": [
-   [
-    "2025-12-23",
-    2.83
-   ],
    [
     "2025-12-24",
     2.84
@@ -4159,9 +4155,13 @@
    [
     "2026-12-04",
     3.55
+   ],
+   [
+    "2026-12-07",
+    3.63
    ]
   ]
  },
  "metals": null,
- "metals_error": "DataUnavailable: No provider could satisfy: ohlcv:XAG/USD:2015-01-01:2026-12-08\n  [FAIL] twelvedata (89ms): HTTPError: 404 Client Error: Not Found for url: https://api.twelvedata.com/time_series?symbol=XAG%2FUSD&interval=1day&start_date=2015-01-01&end_date=2026-12-08&outputsize=5000&apikey=[REDACTED]\n  [FAIL] polygon (167ms): HTTPError: 404 Client Error: Not Found for url: https://api.polygon.io/v2/aggs/ticker/XAG/USD/range/1/day/2015-01-01/2026-12-08?adjusted=true&sort=asc&limit=50000&apiKey=[REDACTED]\n  [FAIL] fmp (215ms): HTTPError: 403 Client Error: Forbidden for url: https://financialmodelingprep.com/api/v3/historical-price-full/XAG/USD?from=2015-01-01&to=2026-12-08&apikey=[REDACTED]\n  [FAIL] finnhub (121ms): HTTPError: 403 Client Error: Forbidden for url: https://finnhub.io/api/v1/stock/candle?symbol=XAG%2FUSD&resolution=D&from=1420070400&to=1796688000&token=[REDACTED]\n  [FAIL] alphavantage (115ms): RuntimeError: alphavantage: Thank you for using Alpha Vantage! This is a premium endpoint. You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly unlock all premium endpoints"
+ "metals_error": "DataUnavailable: No provider could satisfy: ohlcv:XAG/USD:2015-01-01:2026-12-08\n  [FAIL] twelvedata (42ms): HTTPError: 404 Client Error: Not Found for url: https://api.twelvedata.com/time_series?symbol=XAG%2FUSD&interval=1day&start_date=2015-01-01&end_date=2026-12-08&outputsize=5000&apikey=[REDACTED]\n  [FAIL] polygon (110ms): HTTPError: 404 Client Error: Not Found for url: https://api.polygon.io/v2/aggs/ticker/XAG/USD/range/1/day/2015-01-01/2026-12-08?adjusted=true&sort=asc&limit=50000&apiKey=[REDACTED]\n  [FAIL] fmp (27ms): HTTPError: 403 Client Error: Forbidden for url: https://financialmodelingprep.com/api/v3/historical-price-full/XAG/USD?from=2015-01-01&to=2026-12-08&apikey=[REDACTED]\n  [FAIL] finnhub (60ms): HTTPError: 403 Client Error: Forbidden for url: https://finnhub.io/api/v1/stock/candle?symbol=XAG%2FUSD&resolution=D&from=1420070400&to=1796688000&token=[REDACTED]\n  [FAIL] alphavantage (34ms): RuntimeError: alphavantage: Thank you for using Alpha Vantage! This is a premium endpoint. You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly unlock all premium endpoints"
 }
