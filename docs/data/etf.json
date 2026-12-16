@@ -5,9 +5,9 @@
   "QQQ"
  ],
  "failures": {
-  "SMH": "[FAIL] fmp (281ms): HTTPError: 403 Client Error: Forbidden for url: https://financialmodelingprep.com/api/v3/etf-holder/SMH?apikey=[REDACTED]",
-  "SOXX": "[FAIL] fmp (220ms): HTTPError: 403 Client Error: Forbidden for url: https://financialmodelingprep.com/api/v3/etf-holder/SOXX?apikey=[REDACTED]",
-  "QQQ": "[FAIL] fmp (234ms): HTTPError: 403 Client Error: Forbidden for url: https://financialmodelingprep.com/api/v3/etf-holder/QQQ?apikey=[REDACTED]"
+  "SMH": "[FAIL] fmp (137ms): HTTPError: 403 Client Error: Forbidden for url: https://financialmodelingprep.com/api/v3/etf-holder/SMH?apikey=[REDACTED]",
+  "SOXX": "[FAIL] fmp (166ms): HTTPError: 403 Client Error: Forbidden for url: https://financialmodelingprep.com/api/v3/etf-holder/SOXX?apikey=[REDACTED]",
+  "QQQ": "[FAIL] fmp (173ms): HTTPError: 403 Client Error: Forbidden for url: https://financialmodelingprep.com/api/v3/etf-holder/QQQ?apikey=[REDACTED]"
  },
  "notes": [],
  "concentration": [],

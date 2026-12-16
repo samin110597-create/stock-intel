@@ -12,7 +12,7 @@
   "real_yield_chg_60d_bp": 10.0,
   "breakeven_chg_60d_bp": -26.0,
   "dxy_chg_60d_pct": 5.28,
-  "hy_oas_chg_60d_bp": 119.0
+  "hy_oas_chg_60d_bp": 123.0
  },
  "missing": [],
  "freshness": [
@@ -74,8 +74,8 @@
    "series": "hy_spread",
    "fred_id": "BAMLH0A0HYM2",
    "freq": "D",
-   "last_obs": "2026-12-14T00:00:00.000",
-   "age_days": 2,
+   "last_obs": "2026-12-15T00:00:00.000",
+   "age_days": 1,
    "tolerance_days": 8,
    "status": "ok"
   },
@@ -3161,10 +3161,6 @@
   ],
   "hy_spread": [
    [
-    "2026-01-02",
-    2.83
-   ],
-   [
     "2026-01-05",
     2.81
    ],
@@ -4159,9 +4155,13 @@
    [
     "2026-12-14",
     3.85
+   ],
+   [
+    "2026-12-15",
+    3.91
    ]
   ]
  },
  "metals": null,
- "metals_error": "DataUnavailable: No provider could satisfy: ohlcv:XAG/USD:2015-01-01:2026-12-16\n  [FAIL] twelvedata (107ms): HTTPError: 404 Client Error: Not Found for url: https://api.twelvedata.com/time_series?symbol=XAG%2FUSD&interval=1day&start_date=2015-01-01&end_date=2026-12-16&outputsize=5000&apikey=[REDACTED]\n  [FAIL] polygon (233ms): HTTPError: 404 Client Error: Not Found for url: https://api.polygon.io/v2/aggs/ticker/XAG/USD/range/1/day/2015-01-01/2026-12-16?adjusted=true&sort=asc&limit=50000&apiKey=[REDACTED]\n  [FAIL] fmp (242ms): HTTPError: 403 Client Error: Forbidden for url: https://financialmodelingprep.com/api/v3/historical-price-full/XAG/USD?from=2015-01-01&to=2026-12-16&apikey=[REDACTED]\n  [FAIL] finnhub (213ms): HTTPError: 403 Client Error: Forbidden for url: https://finnhub.io/api/v1/stock/candle?symbol=XAG%2FUSD&resolution=D&from=1420070400&to=1797379200&token=[REDACTED]\n  [FAIL] alphavantage (160ms): RuntimeError: alphavantage: Thank you for using Alpha Vantage! This is a premium endpoint. You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly unlock all premium endpoints"
+ "metals_error": "DataUnavailable: No provider could satisfy: ohlcv:XAG/USD:2015-01-01:2026-12-16\n  [FAIL] twelvedata (117ms): HTTPError: 404 Client Error: Not Found for url: https://api.twelvedata.com/time_series?symbol=XAG%2FUSD&interval=1day&start_date=2015-01-01&end_date=2026-12-16&outputsize=5000&apikey=[REDACTED]\n  [FAIL] polygon (182ms): HTTPError: 404 Client Error: Not Found for url: https://api.polygon.io/v2/aggs/ticker/XAG/USD/range/1/day/2015-01-01/2026-12-16?adjusted=true&sort=asc&limit=50000&apiKey=[REDACTED]\n  [FAIL] fmp (166ms): HTTPError: 403 Client Error: Forbidden for url: https://financialmodelingprep.com/api/v3/historical-price-full/XAG/USD?from=2015-01-01&to=2026-12-16&apikey=[REDACTED]\n  [FAIL] finnhub (306ms): HTTPError: 403 Client Error: Forbidden for url: https://finnhub.io/api/v1/stock/candle?symbol=XAG%2FUSD&resolution=D&from=1420070400&to=1797379200&token=[REDACTED]\n  [FAIL] alphavantage (115ms): RuntimeError: alphavantage: Thank you for using Alpha Vantage! This is a premium endpoint. You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly unlock all premium endpoints"
 }
