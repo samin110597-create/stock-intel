@@ -4,16 +4,16 @@
    "status": "NOT QUALIFIED",
    "horizon_days": 5,
    "reasons": [
-    "Brier skill -0.0431 < 0.005 (no better than predicting the base rate)",
+    "Brier skill -0.0427 < 0.005 (no better than predicting the base rate)",
     "skill positive in only 2/6 folds (unstable across time, likely one lucky regime)",
     "permutation p=0.462 > 0.05 (skill indistinguishable from noise)"
    ],
    "scorecard": {
-    "Out-of-sample rows": 475,
-    "Base rate": 0.6042,
-    "Brier score": 0.25531,
-    "Brier skill": -0.04308,
-    "Log loss": 0.70645,
+    "Out-of-sample rows": 476,
+    "Base rate": 0.605,
+    "Brier score": 0.25515,
+    "Brier skill": -0.04268,
+    "Log loss": 0.70611,
     "Permutation p-value": 0.4618,
     "Folds with positive skill": "2 of 6"
    },
@@ -23,7 +23,7 @@
     -0.0477,
     0.0177,
     -0.0366,
-    -0.0041
+    -0.0039
    ],
    "reliability": [
     {
@@ -56,10 +56,10 @@
     },
     {
      "bin": "0.5-0.6",
-     "n": 284,
+     "n": 285,
      "predicted": 0.5531,
-     "observed": 0.6408,
-     "gap": -0.0878
+     "observed": 0.6421,
+     "gap": -0.089
     },
     {
      "bin": "0.6-0.7",
@@ -78,15 +78,15 @@
     },
     {
      "decile": 1,
-     "n": 47,
-     "pred": 0.3928,
-     "observed": 0.4894
+     "n": 48,
+     "pred": 0.3935,
+     "observed": 0.5
     },
     {
      "decile": 2,
-     "n": 102,
-     "pred": 0.4944,
-     "observed": 0.6569
+     "n": 101,
+     "pred": 0.495,
+     "observed": 0.6535
     },
     {
      "decile": 3,
@@ -102,9 +102,9 @@
     },
     {
      "decile": 5,
-     "n": 113,
+     "n": 114,
      "pred": 0.5768,
-     "observed": 0.5221
+     "observed": 0.5263
     },
     {
      "decile": 6,
@@ -125,17 +125,17 @@
    "status": "NOT QUALIFIED",
    "horizon_days": 5,
    "reasons": [
-    "Brier skill -0.0403 < 0.005 (no better than predicting the base rate)",
+    "Brier skill -0.0402 < 0.005 (no better than predicting the base rate)",
     "skill positive in only 1/6 folds (unstable across time, likely one lucky regime)",
-    "permutation p=0.798 > 0.05 (skill indistinguishable from noise)"
+    "permutation p=0.793 > 0.05 (skill indistinguishable from noise)"
    ],
    "scorecard": {
-    "Out-of-sample rows": 475,
-    "Base rate": 0.5284,
-    "Brier score": 0.26173,
-    "Brier skill": -0.04032,
-    "Log loss": 0.72089,
-    "Permutation p-value": 0.7976,
+    "Out-of-sample rows": 476,
+    "Base rate": 0.5294,
+    "Brier score": 0.26154,
+    "Brier skill": -0.04022,
+    "Log loss": 0.72051,
+    "Permutation p-value": 0.7926,
     "Folds with positive skill": "1 of 6"
    },
    "fold_skill": [
@@ -144,7 +144,7 @@
     -0.0106,
     0.0469,
     -0.1527,
-    -0.0675
+    -0.0661
    ],
    "reliability": [
     {
@@ -163,10 +163,10 @@
     },
     {
      "bin": "0.5-0.6",
-     "n": 334,
+     "n": 335,
      "predicted": 0.5692,
-     "observed": 0.5449,
-     "gap": 0.0243
+     "observed": 0.5463,
+     "gap": 0.023
     },
     {
      "bin": "0.6-0.7",
@@ -217,9 +217,9 @@
     },
     {
      "decile": 4,
-     "n": 72,
+     "n": 73,
      "pred": 0.5843,
-     "observed": 0.4306
+     "observed": 0.4384
     },
     {
      "decile": 5,
