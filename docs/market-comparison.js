@@ -19,7 +19,7 @@ function timely(q,symbol,now=Date.now()){
   if(!q || q.symbol!==symbol || !Number.isFinite(q.as_of) ||
     !(Number.isFinite(q.price)&&q.price>0) || q.currency && q.currency!=='USD')return false;
   const t=q.as_of*1000,ss=sessionAt(now);
-  return !ss.off && t<=now && now-t<=(ss.regular?90000:180000) && sessionAt(t).key===ss.key;
+  return !ss.off && t<=now && now-t<=(ss.regular?90000:180000) && sessionAt(t).key === ss.key;
 }
 
 // Research model v1. Units are score points, never probabilities.
@@ -76,7 +76,7 @@ function pressure(strikes) {
         !(t>0 && t<=now) || now-t>7*86400000 || !Array.isArray(g.strikes) ||
         !g.strikes.some(b => valid(b?.k) && Number.isFinite(b.g) && b.g!==0)) return null;
     const levels = [['call wall',g.callWall],['put wall',g.putWall],['flip',g.flip]].filter(([,n])=>valid(n));
-    return {t, levels, old:now-t>20*60000||!sessionAt(now).regular||sessionAt(t).key!==sessionAt(now).key, partial:g.truncated===true, spot:g.spot, net:g.totalGex};
+    return {t, levels, old:now-t>20*60000||!sessionAt(now).regular||sessionAt(t).key !== sessionAt(now).key, partial:g.truncated===true, spot:g.spot, net:g.totalGex};
   }
 
   function describe(q, g) {
@@ -181,7 +181,7 @@ function pressure(strikes) {
   const refs=new Map();
   function eligibleMap(x,s,t=Date.now()) {
     const g=normalizeMap(x,s,t);
-    if(!g||g.partial||g.old||!sessionAt(t).regular||sessionAt(g.t).key!==sessionAt(t).key)return null;
+    if(!g||g.partial||g.old||!sessionAt(t).regular||sessionAt(g.t).key !== sessionAt(t).key)return null;
     return pressure(x.strikes);
   }
   async function sample(s) {
@@ -242,7 +242,7 @@ function pressure(strikes) {
   button.onclick=refresh;
   details.ontoggle=refresh;
   document.addEventListener('visibilitychange',refresh);
-  id('lookup').addEventListener('keydown',e=>{if(e.key==='Enter')refresh();});
+  id('lookup').addEventListener('keydown',e=>{if(e.key === 'Enter')refresh();});
   // Detect changes made programmatically by the host, including archive mode.
   setInterval(()=>{
     const blocked = archive();
