@@ -1,7 +1,7 @@
 {
- "built_at": "2026-12-25 17:39 UTC",
- "run_id": "122",
- "commit": "15c8579",
+ "built_at": "2026-12-28 21:27 UTC",
+ "run_id": "123",
+ "commit": "41afc47",
  "providers_live": [
   "twelvedata",
   "polygon",
@@ -34,287 +34,287 @@
    "request": "macro:DFII10:2015-01-01",
    "provider": "fred",
    "ok": true,
-   "ms": 381,
-   "detail": "2994 rows"
+   "ms": 312,
+   "detail": "2996 rows"
   },
   {
    "request": "macro:DGS10:2015-01-01",
    "provider": "fred",
    "ok": true,
-   "ms": 242,
-   "detail": "2994 rows"
+   "ms": 282,
+   "detail": "2996 rows"
   },
   {
    "request": "macro:T10YIE:2015-01-01",
    "provider": "fred",
    "ok": true,
-   "ms": 212,
+   "ms": 224,
    "detail": "2996 rows"
   },
   {
    "request": "macro:DFII5:2015-01-01",
    "provider": "fred",
    "ok": true,
-   "ms": 205,
-   "detail": "2994 rows"
+   "ms": 325,
+   "detail": "2996 rows"
   },
   {
    "request": "macro:DTWEXBGS:2015-01-01",
    "provider": "fred",
    "ok": true,
-   "ms": 199,
-   "detail": "2983 rows"
+   "ms": 244,
+   "detail": "2987 rows"
   },
   {
    "request": "macro:DEXCAUS:2015-01-01",
    "provider": "fred",
    "ok": true,
-   "ms": 268,
-   "detail": "2990 rows"
+   "ms": 231,
+   "detail": "2994 rows"
   },
   {
    "request": "macro:DFF:2015-01-01",
    "provider": "fred",
    "ok": true,
-   "ms": 199,
-   "detail": "4374 rows"
+   "ms": 236,
+   "detail": "4377 rows"
   },
   {
    "request": "macro:CPIAUCSL:2015-01-01",
    "provider": "fred",
    "ok": true,
-   "ms": 517,
+   "ms": 213,
    "detail": "142 rows"
   },
   {
    "request": "macro:CPILFESL:2015-01-01",
    "provider": "fred",
    "ok": true,
-   "ms": 214,
+   "ms": 456,
    "detail": "142 rows"
   },
   {
    "request": "macro:PPIACO:2015-01-01",
    "provider": "fred",
    "ok": true,
-   "ms": 190,
+   "ms": 230,
    "detail": "143 rows"
   },
   {
    "request": "macro:M2SL:2015-01-01",
    "provider": "fred",
    "ok": true,
-   "ms": 408,
+   "ms": 235,
    "detail": "143 rows"
   },
   {
    "request": "macro:UNRATE:2015-01-01",
    "provider": "fred",
    "ok": true,
-   "ms": 217,
+   "ms": 291,
    "detail": "142 rows"
   },
   {
    "request": "macro:T10Y2Y:2015-01-01",
    "provider": "fred",
    "ok": true,
-   "ms": 226,
+   "ms": 245,
    "detail": "2996 rows"
   },
   {
    "request": "macro:BAMLH0A0HYM2:2015-01-01",
    "provider": "fred",
    "ok": true,
-   "ms": 221,
-   "detail": "786 rows"
+   "ms": 223,
+   "detail": "784 rows"
   },
   {
    "request": "macro:WALCL:2015-01-01",
    "provider": "fred",
    "ok": true,
-   "ms": 196,
+   "ms": 538,
    "detail": "624 rows"
   },
   {
-   "request": "ohlcv:XAU/USD:2015-01-01:2026-12-25",
+   "request": "ohlcv:XAU/USD:2015-01-01:2026-12-28",
    "provider": "twelvedata",
    "ok": true,
-   "ms": 199,
-   "detail": "3100 rows"
+   "ms": 1931,
+   "detail": "3103 rows"
   },
   {
-   "request": "ohlcv:XAG/USD:2015-01-01:2026-12-25",
+   "request": "ohlcv:XAG/USD:2015-01-01:2026-12-28",
    "provider": "twelvedata",
    "ok": false,
-   "ms": 47,
-   "detail": "HTTPError: 404 Client Error: Not Found for url: https://api.twelvedata.com/time_series?symbol=XAG%2FUSD&interval=1day&start_date=2015-01-01&end_date=2026-12-25&outputsize=5000&apikey=[REDACTED]"
+   "ms": 106,
+   "detail": "HTTPError: 404 Client Error: Not Found for url: https://api.twelvedata.com/time_series?symbol=XAG%2FUSD&interval=1day&start_date=2015-01-01&end_date=2026-12-28&outputsize=5000&apikey=[REDACTED]"
   },
   {
-   "request": "ohlcv:XAG/USD:2015-01-01:2026-12-25",
+   "request": "ohlcv:XAG/USD:2015-01-01:2026-12-28",
    "provider": "polygon",
    "ok": false,
-   "ms": 123,
-   "detail": "HTTPError: 404 Client Error: Not Found for url: https://api.polygon.io/v2/aggs/ticker/XAG/USD/range/1/day/2015-01-01/2026-12-25?adjusted=true&sort=asc&limit=50000&apiKey=[REDACTED]"
+   "ms": 159,
+   "detail": "HTTPError: 404 Client Error: Not Found for url: https://api.polygon.io/v2/aggs/ticker/XAG/USD/range/1/day/2015-01-01/2026-12-28?adjusted=true&sort=asc&limit=50000&apiKey=[REDACTED]"
   },
   {
-   "request": "ohlcv:XAG/USD:2015-01-01:2026-12-25",
+   "request": "ohlcv:XAG/USD:2015-01-01:2026-12-28",
    "provider": "fmp",
    "ok": false,
-   "ms": 118,
-   "detail": "HTTPError: 403 Client Error: Forbidden for url: https://financialmodelingprep.com/api/v3/historical-price-full/XAG/USD?from=2015-01-01&to=2026-12-25&apikey=[REDACTED]"
+   "ms": 232,
+   "detail": "HTTPError: 403 Client Error: Forbidden for url: https://financialmodelingprep.com/api/v3/historical-price-full/XAG/USD?from=2015-01-01&to=2026-12-28&apikey=[REDACTED]"
   },
   {
-   "request": "ohlcv:XAG/USD:2015-01-01:2026-12-25",
+   "request": "ohlcv:XAG/USD:2015-01-01:2026-12-28",
    "provider": "finnhub",
    "ok": false,
-   "ms": 112,
-   "detail": "HTTPError: 403 Client Error: Forbidden for url: https://finnhub.io/api/v1/stock/candle?symbol=XAG%2FUSD&resolution=D&from=1420070400&to=1798156800&token=[REDACTED]"
+   "ms": 138,
+   "detail": "HTTPError: 403 Client Error: Forbidden for url: https://finnhub.io/api/v1/stock/candle?symbol=XAG%2FUSD&resolution=D&from=1420070400&to=1798416000&token=[REDACTED]"
   },
   {
-   "request": "ohlcv:XAG/USD:2015-01-01:2026-12-25",
+   "request": "ohlcv:XAG/USD:2015-01-01:2026-12-28",
    "provider": "alphavantage",
    "ok": false,
-   "ms": 52,
+   "ms": 108,
    "detail": "RuntimeError: alphavantage: Thank you for using Alpha Vantage! This is a premium endpoint. You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly unlock all premium endpoints"
   },
   {
    "request": "macro:DFII10:2015-01-01",
    "provider": "fred",
    "ok": true,
-   "ms": 216,
-   "detail": "2994 rows"
+   "ms": 296,
+   "detail": "2996 rows"
   },
   {
    "request": "macro:DGS10:2015-01-01",
    "provider": "fred",
    "ok": true,
-   "ms": 475,
-   "detail": "2994 rows"
+   "ms": 252,
+   "detail": "2996 rows"
   },
   {
    "request": "macro:T10YIE:2015-01-01",
    "provider": "fred",
    "ok": true,
-   "ms": 186,
+   "ms": 242,
    "detail": "2996 rows"
   },
   {
    "request": "macro:DFII5:2015-01-01",
    "provider": "fred",
    "ok": true,
-   "ms": 192,
-   "detail": "2994 rows"
+   "ms": 274,
+   "detail": "2996 rows"
   },
   {
    "request": "macro:DTWEXBGS:2015-01-01",
    "provider": "fred",
    "ok": true,
-   "ms": 206,
-   "detail": "2983 rows"
+   "ms": 240,
+   "detail": "2987 rows"
   },
   {
    "request": "macro:DEXCAUS:2015-01-01",
    "provider": "fred",
    "ok": true,
-   "ms": 228,
-   "detail": "2990 rows"
+   "ms": 286,
+   "detail": "2994 rows"
   },
   {
    "request": "macro:DFF:2015-01-01",
    "provider": "fred",
    "ok": true,
-   "ms": 221,
-   "detail": "4374 rows"
+   "ms": 299,
+   "detail": "4377 rows"
   },
   {
    "request": "macro:CPIAUCSL:2015-01-01",
    "provider": "fred",
    "ok": true,
-   "ms": 175,
+   "ms": 329,
    "detail": "142 rows"
   },
   {
    "request": "macro:CPILFESL:2015-01-01",
    "provider": "fred",
    "ok": true,
-   "ms": 378,
+   "ms": 294,
    "detail": "142 rows"
   },
   {
    "request": "macro:PPIACO:2015-01-01",
    "provider": "fred",
    "ok": true,
-   "ms": 215,
+   "ms": 263,
    "detail": "143 rows"
   },
   {
    "request": "macro:M2SL:2015-01-01",
    "provider": "fred",
    "ok": true,
-   "ms": 186,
+   "ms": 227,
    "detail": "143 rows"
   },
   {
    "request": "macro:UNRATE:2015-01-01",
    "provider": "fred",
    "ok": true,
-   "ms": 209,
+   "ms": 344,
    "detail": "142 rows"
   },
   {
    "request": "macro:T10Y2Y:2015-01-01",
    "provider": "fred",
    "ok": true,
-   "ms": 223,
+   "ms": 245,
    "detail": "2996 rows"
   },
   {
    "request": "macro:BAMLH0A0HYM2:2015-01-01",
    "provider": "fred",
    "ok": true,
-   "ms": 203,
-   "detail": "786 rows"
+   "ms": 244,
+   "detail": "784 rows"
   },
   {
    "request": "macro:WALCL:2015-01-01",
    "provider": "fred",
    "ok": true,
-   "ms": 188,
+   "ms": 235,
    "detail": "624 rows"
   },
   {
-   "request": "ohlcv:MU:2015-01-01:2026-12-25",
+   "request": "ohlcv:MU:2015-01-01:2026-12-28",
    "provider": "twelvedata",
    "ok": true,
-   "ms": 182,
+   "ms": 500,
    "detail": "3013 rows"
   },
   {
-   "request": "ohlcv:NVDA:2015-01-01:2026-12-25",
+   "request": "ohlcv:NVDA:2015-01-01:2026-12-28",
    "provider": "twelvedata",
    "ok": true,
-   "ms": 173,
+   "ms": 527,
    "detail": "3013 rows"
   },
   {
    "request": "holdings:SMH",
    "provider": "fmp",
    "ok": false,
-   "ms": 130,
+   "ms": 168,
    "detail": "HTTPError: 403 Client Error: Forbidden for url: https://financialmodelingprep.com/api/v3/etf-holder/SMH?apikey=[REDACTED]"
   },
   {
    "request": "holdings:SOXX",
    "provider": "fmp",
    "ok": false,
-   "ms": 129,
+   "ms": 168,
    "detail": "HTTPError: 403 Client Error: Forbidden for url: https://financialmodelingprep.com/api/v3/etf-holder/SOXX?apikey=[REDACTED]"
   },
   {
    "request": "holdings:QQQ",
    "provider": "fmp",
    "ok": false,
-   "ms": 100,
+   "ms": 439,
    "detail": "HTTPError: 403 Client Error: Forbidden for url: https://financialmodelingprep.com/api/v3/etf-holder/QQQ?apikey=[REDACTED]"
   }
  ]
